@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salary Calculator</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Salary Calculator</h1>
+        </header>
+        <main>
+            <div class="input-group">
+                <label for="basic-salary">Basic Salary</label>
+                <input type="number" id="basic-salary" placeholder="Enter your basic salary">
+
+                <label for="shift-start">Start of Shift</label>
+                <input type="number" id="shift-start" placeholder="Start of shift (24-hour format if applicable)">
+
+                <label for="shift-end">End of Shift</label>
+                <input type="number" id="shift-end" placeholder="End of shift (24-hour format if applicable)">
+                <button id="calculate">Calculate</button>
+            </div>
+
+
+            <div class="output-group">
+                <h5>Tax</h5>
+                <p id="tax">-</p>
+                <h5>SSS</h5>
+                <p id="sss">-</p>
+                <h5>Philhealth</h5>
+                <p id="philhealth">-</p>
+                <h5>Pagibig</h5>
+                <p id="pagibig">-</p>
+                <h5>Total Deductions:</h5>
+                <p id="total-deductions">-</p>
+                <h2>Net Salary:</h2>
+                <p id="net-salary">-</p>
+                <h5>Mid Shift Bonus:</h5>
+                <p id="mid-bonus">-</p>
+                <h5>Night Shift Bonus:</h5>
+                <p id="night-bonus">-</p>
+            </div>
+        </main>
+    </div>
+    <script src="main.js" type="module"></script>
+</body>
+
+</html>

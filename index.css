@@ -1,0 +1,150 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Base */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f7f7f7;
+    color: #111;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Container */
+.container {
+    width: 100%;
+    max-width: 420px;
+    background: #fff;
+    padding: 28px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Header */
+header {
+    margin-bottom: 24px;
+}
+
+header h1 {
+    font-size: 24px;
+    font-weight: 600;
+    text-align: center;
+}
+
+/* Layout */
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+/* Input Group */
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+label {
+    font-size: 13px;
+    color: #444;
+}
+
+/* Inputs */
+input {
+    padding: 12px 14px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    font-size: 14px;
+    outline: none;
+    transition: all 0.2s ease;
+}
+
+/* Input focus */
+input:focus {
+    border-color: #000;
+    box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.05);
+}
+
+/* Button */
+button {
+    margin-top: 12px;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    background-color: #000;
+    color: #fff;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+/* Button hover */
+button:hover {
+    opacity: 0.85;
+}
+
+/* Button click */
+button:active {
+    transform: scale(0.98);
+}
+
+/* Output Group */
+.output-group {
+    background: #fafafa;
+    border-radius: 12px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Labels */
+.output-group h5 {
+    font-size: 12px;
+    color: #666;
+}
+
+/* Values */
+.output-group p {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* Net Salary emphasis */
+.output-group h2 {
+    margin-top: 12px;
+    font-size: 16px;
+}
+
+#net-salary {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+@media (max-width: 480px) {
+    body {
+        align-items: flex-start;
+        padding: 20px 12px;
+    }
+
+    .container {
+        padding: 20px;
+        border-radius: 12px;
+    }
+
+    header h1 {
+        font-size: 20px;
+    }
+
+    input,
+    button {
+        font-size: 16px;
+    }
+}
