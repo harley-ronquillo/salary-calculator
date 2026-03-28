@@ -13,6 +13,9 @@ document.addEventListener('DOMContentLoaded', () => {
     const pagibigOutput = document.getElementById('pagibig');
     const taxOutput = document.getElementById('tax');
     const totalDeductionsOutput = document.getElementById('total-deductions');
+    const isAceInput = document.getElementById('is-ace');
+    const firstCutoffOutput = document.getElementById('first-cutoff');
+    const secondCutoffOutput = document.getElementById('second-cutoff');
 
     // New outputs for bonuses
     const midBonusOutput = document.getElementById('mid-bonus');
@@ -22,16 +25,19 @@ document.addEventListener('DOMContentLoaded', () => {
         const basicSalary = parseFloat(basicSalaryInput.value);
         const startShift = parseFloat(startShiftInput.value);
         const endShift = parseFloat(endShiftInput.value);
+        const isAce = isAceInput.checked;
 
         if (basicSalary > 0 && !isNaN(startShift) && !isNaN(endShift)) {
             const calculator = new SalaryCalculator(
                 basicSalary,
                 startShift,
-                endShift
+                endShift,
+                isAce
             );
 
             // Net salary
             const netSalary = calculator.getNetSalary();
+            const { firstCutoff, secondCutoff } = calculator.getEveryCutOff();
 
             // Deductions
             const sssAmount = calculator.calculateSSS(basicSalary);
@@ -52,7 +58,10 @@ document.addEventListener('DOMContentLoaded', () => {
             pagibigOutput.textContent = format(pagibigAmount);
             taxOutput.textContent = format(taxAmount);
             totalDeductionsOutput.textContent = format(totalDeductions);
-            netSalaryOutput.textContent = format(netSalary);
+            netSalaryOutput.textContent = format(firstCutoff + secondCutoff);
+            firstCutoffOutput.textContent = format(firstCutoff);
+            secondCutoffOutput.textContent = format(secondCutoff);
+
 
             // Show shift bonuses
             midBonusOutput.textContent = midPremium > 0 ? format(midPremium) : '-';
